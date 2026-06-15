@@ -1,0 +1,15 @@
+CASO: Cocina abierta · Alicante
+===============================
+
+Guarda aquí las fotos ORIGINALES de esta obra. Sugerencia de nombres:
+
+  resultado.jpg   -> foto del acabado final (la grande)
+  01-antes.jpg    -> punto de partida
+  02-estructura.jpg
+  03-mobiliario.jpg
+  04-encimera.jpg
+  05-acabado.jpg
+
+CÓMO PUBLICARLAS EN LA WEB:
+Abre casos.html en el editor y ARRASTRA cada foto sobre su hueco
+(el del caso 03). La foto se guarda sola y aparece en la web.

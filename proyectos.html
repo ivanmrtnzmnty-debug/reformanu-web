@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es" data-frame="on">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proyectos — Reformas realizadas en Elche y Santa Pola | Reformanu</title>
+<meta name="description" content="Galería de reformas realizadas por Reformanu: cocinas, baños, suelos y reformas integrales en Elche, Santa Pola y Alicante.">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="reformanu-premium.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header on-dark" data-screen-label="Header">
+  <div class="wrap">
+    <a class="logo" href="index.html"><strong>REFORMA<em>NU</em></strong><span>Elche · Santa Pola</span></a>
+    <nav class="nav">
+      <a href="index.html">Inicio</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="proyectos.html">Proyectos</a>
+      <a href="casos.html">Casos</a>
+      <a href="garantia.html">Garantía</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <button class="menu-btn" type="button" aria-label="Abrir menú" onclick="this.closest('.site-header').classList.toggle('menu-open');">☰</button>
+    <a class="btn btn-primary btn-sm" href="contacto.html">Pedir presupuesto</a>
+  </div>
+</header>
+
+<!-- ============ PAGE HERO ============ -->
+<section class="page-hero on-dark has-media" data-screen-label="Cabecera Proyectos">
+  <div class="wrap">
+    <div>
+      <div class="crumb"><a href="index.html">Inicio</a> <span>/</span> <span>Proyectos</span></div>
+      <span class="kicker">Obras reales</span>
+      <h1>El acabado, <span class="hl">a la vista</span></h1>
+      <p>Una muestra de reformas terminadas por nuestro equipo en Elche, Santa Pola y provincia de Alicante. Cocinas, baños, suelos, escaleras, reformas integrales y piscinas.</p>
+      <ul class="ph-points">
+        <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-1.2 14.2-3.5-3.5 1.4-1.4 2.1 2.1 4.9-4.9 1.4 1.4-6.3 6.3Z"/></svg>Sin retoques</li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-1.2 14.2-3.5-3.5 1.4-1.4 2.1 2.1 4.9-4.9 1.4 1.4-6.3 6.3Z"/></svg>Ejecutadas por equipo propio</li>
+      </ul>
+    </div>
+    <div class="page-hero-media">
+      <div class="frame">
+        <image-slot id="proj-hero" src="img/obras/bano-travertino.jpg" style="width: 100%; height: 420px;" shape="rounded" radius="9" placeholder="Imagen de proyecto terminado"></image-slot>
+      </div>
+      <div class="badge-card">
+        <span class="seal"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2 4 5v6c0 4.4 3.1 8.6 8 10 4.9-1.4 8-5.6 8-10V5l-8-3Zm-1 13-3-3 1.4-1.4 1.6 1.6 4-4L16.4 8 11 15Z"/></svg></span>
+        <div>
+          <strong>Obras terminadas</strong>
+          <span>Trabajo real, sin filtros</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALERÍA ============ -->
+<section class="section" data-screen-label="Galería de proyectos">
+  <div class="wrap">
+    <div class="filters" id="filters">
+      <button class="active" data-f="all">Todos</button>
+      <button data-f="cocinas">Cocinas</button>
+      <button data-f="banos">Baños</button>
+      <button data-f="suelos">Suelos</button>
+      <button data-f="escaleras">Escaleras</button>
+      <button data-f="integral">Integral</button>
+      <button data-f="piscinas">Piscinas</button>
+    </div>
+    <div class="work-grid" id="grid">
+      <figure class="work-item" data-cat="cocinas"><img src="img/obras/cocina-verde.jpg" alt="Cocina en L con frente verde reformada por Reformanu en Elche" loading="lazy"><span class="wm">REFORMANU</span><figcaption>Cocina en L con frente verde · Elche</figcaption></figure>
+      <figure class="work-item" data-cat="cocinas"><img src="img/obras/cocina-marmol.jpg" alt="Cocina con isla de mármol reformada por Reformanu en Elche" loading="lazy"><span class="wm">REFORMANU</span><figcaption>Cocina con isla de mármol · Elche</figcaption></figure>
+      <figure class="work-item" data-cat="cocinas"><img src="img/obras/cocina-marron.jpg" alt="Cocina blanca con encimera de madera reformada por Reformanu en Santa Pola" loading="lazy"><span class="wm">REFORMANU</span><figcaption>Encimera de madera · Santa Pola</figcaption></figure>
+      <figure class="work-item" data-cat="cocinas"><img src="img/obras/cocina-negra.jpg" alt="Cocina moderna en negro mate reformada por Reformanu en Elche" loading="lazy"><span class="wm">REFORMANU</span><figcaption>Cocina en negro mate · Elche</figcaption></figure>
+      <figure class="work-item" data-cat="cocinas"><img src="img/obras/cocina-blanca.jpg" alt="Cocina blanca minimalista reformada por Reformanu en Elche" loading="lazy"><span class="wm">REFORMANU</span><figcaption>Cocina blanca minimalista · Elche</figcaption></figure>
+      <figure class="work-item" data-cat="cocinas"><img src="img/obras/cocina-c5.jpg" alt="Cocina reformada integralmente por Reformanu" loading="lazy"><span class="wm">REFORMANU</span><figcaption>Cocina · Reforma integral</figcaption></figure>
+
+      <figure class="work-item" data-cat="banos"><img src="img/obras/bano-vanity.jpg" alt="Baño con mueble a medida y espejo LED reformado por Reformanu en Elche" loading="lazy"><span class="wm">REFORMANU</span><figcaption>Mueble a medida y espejo LED · Elche</figcaption></figure>
+      <figure class="work-item" data-cat="banos"><img src="img/obras/bano-mosaico.jpg" alt="Ducha de obra con gresite reformada por Reformanu en Santa Pola" loading="lazy"><span class="wm">REFORMANU</span><figcaption>Ducha de obra con gresite · Santa Pola</figcaption></figure>
+      <figure class="work-item" data-cat="banos"><img src="img/obras/bano-hidraulico.jpg" alt="Baño con suelo hidráulico reformado por Reformanu en Elche" loading="lazy"><span class="wm">REFORMANU</span><figcaption>Azulejo metro y suelo hidráulico · Elche</figcaption></figure>
+      <figure class="work-item" data-cat="banos"><img src="img/obras/bano-ducha.jpg" alt="Plato de ducha con mampara negra reformado por Reformanu en Elche" loading="lazy"><span class="wm">REFORMANU</span><figcaption>Plato de ducha y mampara negra · Elche</figcaption></figure>
+      <figure class="work-item" data-cat="banos"><img src="img/obras/bano-doble.jpg" alt="Baño con doble lavabo y ducha a ras de suelo reformado por Reformanu" loading="lazy"><span class="wm">REFORMANU</span><figcaption>Doble lavabo y ducha a ras · Santa Pola</figcaption></figure>
+      <figure class="work-item" data-cat="banos"><img src="img/obras/bano-led.jpg" alt="Baño con espejo LED y mueble doble reformado por Reformanu" loading="lazy"><span class="wm">REFORMANU</span><figcaption>Espejo LED y mueble doble · Elche</figcaption></figure>
+      <figure class="work-item" data-cat="banos"><img src="img/obras/bano-mampara-cromo.jpg" alt="Baño con mampara corredera de cromo y doble seno reformado por Reformanu" loading="lazy"><span class="wm">REFORMANU</span><figcaption>Mampara corredera y doble seno · Elche</figcaption></figure>
+      <figure class="work-item" data-cat="banos"><img src="img/obras/bano-suite.jpg" alt="Baño en suite con plato de mármol reformado por Reformanu" loading="lazy"><span class="wm">REFORMANU</span><figcaption>Baño en suite · plato de mármol</figcaption></figure>
+      <figure class="work-item" data-cat="banos"><img src="img/obras/bano-radiante.jpg" alt="Aseo con suelo radiante y doble lavabo reformado por Reformanu" loading="lazy"><span class="wm">REFORMANU</span><figcaption>Aseo con suelo radiante · Elche</figcaption></figure>
+
+      <figure class="work-item" data-cat="suelos"><img src="img/obras/suelo-salon.jpg" alt="Salón con tarima porcelánica instalada por Reformanu en Alicante" loading="lazy"><span class="wm">REFORMANU</span><figcaption>Tarima porcelánica en salón · Alicante</figcaption></figure>
+      <figure class="work-item" data-cat="suelos"><img src="img/obras/suelo-tarima.jpg" alt="Suelo porcelánico símil madera instalado por Reformanu en Elche" loading="lazy"><span class="wm">REFORMANU</span><figcaption>Suelo símil madera · Elche</figcaption></figure>
+      <figure class="work-item" data-cat="suelos"><img src="img/obras/suelo-gris.jpg" alt="Porcelánico gris símil madera instalado por Reformanu en Santa Pola" loading="lazy"><span class="wm">REFORMANU</span><figcaption>Porcelánico gris símil madera · Santa Pola</figcaption></figure>
+
+      <figure class="work-item" data-cat="integral"><img src="img/obras/integral-openplan.jpg" alt="Reforma integral con cocina abierta por Reformanu en Santa Pola" loading="lazy"><span class="wm">REFORMANU</span><figcaption>Integral con cocina abierta · Santa Pola</figcaption></figure>
+      <figure class="work-item" data-cat="integral"><img src="img/obras/integral-salon.jpg" alt="Salón reformado de vivienda por Reformanu en Elche" loading="lazy"><span class="wm">REFORMANU</span><figcaption>Salón reformado · Elche</figcaption></figure>
+
+      <figure class="work-item" data-cat="piscinas"><img src="img/obras/piscina-gresite.jpg" alt="Piscina revestida con gresite azul reformada por Reformanu" loading="lazy"><span class="wm">REFORMANU</span><figcaption>Revestimiento de gresite · Piscina</figcaption></figure>
+      <figure class="work-item" data-cat="piscinas"><img src="img/obras/piscina-escalera.jpg" alt="Piscina nueva con escalera de obra revestida en gresite por Reformanu" loading="lazy"><span class="wm">REFORMANU</span><figcaption>Escalera de obra y gresite · Piscina</figcaption></figure>
+
+      <figure class="work-item" data-cat="escaleras"><img src="img/obras/escalera-porcelanico.jpg" alt="Escalera revestida con porcelánico símil madera por Reformanu" loading="lazy"><span class="wm">REFORMANU</span><figcaption>Escalera símil madera · Santa Pola</figcaption></figure>
+      <figure class="work-item" data-cat="escaleras"><img src="img/obras/escalera-marmol.jpg" alt="Escalera de porcelánico con mamperlán de acero por Reformanu en Elche" loading="lazy"><span class="wm">REFORMANU</span><figcaption>Porcelánico con mamperlán · Elche</figcaption></figure>
+      <figure class="work-item" data-cat="escaleras"><img src="img/obras/escalera-terracota.jpg" alt="Escalera revestida en mármol blanco por Reformanu" loading="lazy"><span class="wm">REFORMANU</span><figcaption>Escalera de mármol · Elche</figcaption></figure>
+      <figure class="work-item" data-cat="escaleras"><img src="img/obras/escalera-madera.jpg" alt="Escalera exterior de gres rústico por Reformanu" loading="lazy"><span class="wm">REFORMANU</span><figcaption>Escalera de gres rústico · Alicante</figcaption></figure>
+      <figure class="work-item" data-cat="escaleras"><img src="img/obras/escalera-blanca.jpg" alt="Escalera de acceso exterior revestida en travertino por Reformanu" loading="lazy"><span class="wm">REFORMANU</span><figcaption>Escalera de acceso · exterior</figcaption></figure>
+      <figure class="work-item" data-cat="escaleras"><img src="img/obras/exterior-travertino.jpg" alt="Peldañeado y solado exterior en travertino por Reformanu" loading="lazy"><span class="wm">REFORMANU</span><figcaption>Peldañeado y solado exterior · travertino</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MOSAICO REFORMA INTEGRAL (DESTACADA) ============ -->
+<section class="section" data-screen-label="Reforma integral destacada">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker centered">Caso destacado</span>
+      <h2>Una reforma integral, al detalle</h2>
+      <p>Cuatro imágenes de una misma vivienda reformada de principio a fin. Arrastra una foto sobre cada hueco.</p>
+    </div>
+    <div class="mosaic">
+      <figure class="m-item"><image-slot id="mos-int-1" fit="cover" shape="rect" placeholder="Foto principal de la reforma integral"></image-slot><span class="wm">REFORMANU</span></figure>
+      <figure class="m-item"><image-slot id="mos-int-2" fit="cover" shape="rect" placeholder="Foto 2 (apaisada)"></image-slot><span class="wm">REFORMANU</span></figure>
+      <figure class="m-item"><image-slot id="mos-int-3" fit="cover" shape="rect" placeholder="Foto 3"></image-slot><span class="wm">REFORMANU</span></figure>
+      <figure class="m-item"><image-slot id="mos-int-4" fit="cover" shape="rect" placeholder="Foto 4"></image-slot><span class="wm">REFORMANU</span></figure>
+    </div>
+    <div style="text-align: center; margin-top: 36px;">
+      <a class="btn btn-secondary btn-lg" href="casos.html">Ver reformas paso a paso</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ANTES Y DESPUÉS ============ -->
+<section class="section" data-screen-label="Antes y después">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker centered">Antes y después</span>
+      <h2>Arrastra y mira el cambio</h2>
+      <p>Desliza la cortina hacia la izquierda o la derecha para comparar el antes y el después de una reforma de baño.</p>
+    </div>
+    <div class="ba-compare" id="ba1">
+      <img class="ba-after" src="img/obras/comp-bano-despues.jpg" alt="Baño después de la reforma por Reformanu">
+      <div class="ba-before-wrap"><img class="ba-before" src="img/obras/comp-bano-antes.jpg" alt="Baño antes de la reforma"></div>
+      <div class="ba-divider"><span class="ba-handle"><img class="ba-trowel" src="img/icons/paleta.png" alt=""></span></div>
+      <span class="ba-tag ba-tag-before">Antes</span>
+      <span class="ba-tag ba-tag-after">Después</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BANNER CTA ============ -->
+<section class="section" data-screen-label="Banner CTA">
+  <div class="wrap">
+    <div class="cta-banner on-dark">
+      <div class="copy">
+        <span class="kicker">Tu próxima reforma</span>
+        <h2>¿Quieres un resultado <span class="hl">así en tu casa</span>?</h2>
+        <p>Cuéntanos tu proyecto y te respondemos con una valoración orientativa en menos de 24h, sin compromiso.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary btn-lg btn-framed" href="contacto.html">Pedir presupuesto gratis</a>
+          <a class="btn btn-secondary btn-lg btn-wa" href="https://wa.me/34623177383?text=Hola%2C%20me%20gustar%C3%ADa%20ver%20m%C3%A1s%20fotos%20de%20vuestras%20reformas." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a9.9 9.9 0 0 0-8.5 15.1L2 22l5-1.4A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.6.1a6.7 6.7 0 0 1-2-1.2 7.4 7.4 0 0 1-1.4-1.7c-.1-.3 0-.4.1-.5l.4-.5a1.7 1.7 0 0 0 .3-.4.5.5 0 0 0 0-.4c0-.1-.6-1.4-.8-1.9s-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.1 5 5 0 0 0 1.1 2.7 11.4 11.4 0 0 0 4.4 3.8 14.5 14.5 0 0 0 1.5.6 3.6 3.6 0 0 0 1.6.1 2.7 2.7 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.2-.3-.2-.5-.4Z"></path></svg>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+      <div class="media">
+        <image-slot id="proj-cta" fit="cover" shape="rect" placeholder="Sube aquí tu foto de obra (apaisada, alta calidad)"></image-slot>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer on-dark" data-screen-label="Footer">
+  <div class="wrap">
+    <div class="top">
+      <div class="brand">
+        <a class="logo" href="index.html"><strong>REFORMA<em>NU</em></strong><span>Elche · Santa Pola</span></a>
+        <p>Reformas integrales, baños, cocinas e impermeabilización en Elche y Santa Pola. Equipo propio y garantía por escrito.</p>
+        <div class="f-proof"><span class="stars">★★★★★</span> Opiniones verificadas en Google</div>
+      </div>
+      <div><h4>Servicios</h4><ul><li><a href="servicios.html">Reformas integrales</a></li><li><a href="servicios.html">Reformas de baños</a></li><li><a href="servicios.html">Reformas de cocinas</a></li><li><a href="servicios.html">Impermeabilización</a></li></ul></div>
+      <div><h4>Enlaces</h4><ul><li><a href="proyectos.html">Proyectos</a></li><li><a href="casos.html">Casos</a></li><li><a href="garantia.html">Garantía</a></li><li><a href="nosotros.html">Nosotros</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+      <div><h4>Contacto</h4><ul class="contact-list"><li><span class="ic">✆</span><a href="tel:+34623177383">623 177 383</a></li><li><span class="ic">✉</span><a href="mailto:info@reformanu.com">info@reformanu.com</a></li><li><span class="ic">⌖</span><span>Elche · Santa Pola (Alicante)</span></li><li><span class="ic">◷</span><span>Lunes a viernes · 9:00–19:00</span></li></ul></div>
+    </div>
+    <div class="legal">
+      <span>© 2026 Reformanu · Manuel Ángel Belmonte Díaz · NIF 74246271V</span>
+      <nav><a href="#">Aviso legal</a><a href="#">Política de privacidad</a><a href="#">Política de cookies</a></nav>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/34623177383?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20una%20reforma." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a9.9 9.9 0 0 0-8.5 15.1L2 22l5-1.4A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.6.1a6.7 6.7 0 0 1-2-1.2 7.4 7.4 0 0 1-1.4-1.7c-.1-.3 0-.4.1-.5l.4-.5a1.7 1.7 0 0 0 .3-.4.5.5 0 0 0 0-.4c0-.1-.6-1.4-.8-1.9s-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.1 5 5 0 0 0 1.1 2.7 11.4 11.4 0 0 0 4.4 3.8 14.5 14.5 0 0 0 1.5.6 3.6 3.6 0 0 0 1.6.1 2.7 2.7 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.2-.3-.2-.5-.4Z"></path></svg>
+</a>
+
+<div id="tweaks-root"></div>
+
+<script>
+  (function () {
+    var filters = document.getElementById('filters');
+    var items = Array.prototype.slice.call(document.querySelectorAll('#grid .work-item'));
+    filters.addEventListener('click', function (e) {
+      var btn = e.target.closest('button');
+      if (!btn) return;
+      filters.querySelectorAll('button').forEach(function (b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.dataset.f;
+      items.forEach(function (it) {
+        it.style.display = (f === 'all' || it.dataset.cat === f) ? '' : 'none';
+      });
+    });
+  })();
+</script>
+<script>
+  (function () {
+    var c = document.getElementById('ba1');
+    if (!c) return;
+    var trowel = c.querySelector('.ba-trowel');
+    var lastX = null, resetT = null;
+    function setPos(clientX) {
+      var r = c.getBoundingClientRect();
+      var p = (clientX - r.left) / r.width * 100;
+      p = Math.max(0, Math.min(100, p));
+      c.style.setProperty('--pos', p + '%');
+    }
+    function tilt(clientX) {
+      if (lastX !== null && trowel) {
+        var dx = clientX - lastX;
+        if (Math.abs(dx) > 0.4) {
+          var t = Math.max(-18, Math.min(18, dx * 1.8));
+          trowel.style.setProperty('--tilt', t + 'deg');
+          clearTimeout(resetT);
+          resetT = setTimeout(function () { trowel.style.setProperty('--tilt', '0deg'); }, 130);
+        }
+      }
+      lastX = clientX;
+    }
+    var dragging = false;
+    c.addEventListener('pointerdown', function (e) { dragging = true; try { c.setPointerCapture(e.pointerId); } catch (err) {} lastX = e.clientX; setPos(e.clientX); });
+    c.addEventListener('pointermove', function (e) { if (dragging) { setPos(e.clientX); tilt(e.clientX); } });
+    window.addEventListener('pointerup', function () { dragging = false; lastX = null; if (trowel) trowel.style.setProperty('--tilt', '0deg'); });
+    c.style.setProperty('--pos', '50%');
+  })();
+</script>
+<script src="image-slot.js"></script>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+<script type="text/babel" src="reformanu-tweaks.jsx"></script>
+<script src="i18n.js"></script>
+
+</body>
+</html>

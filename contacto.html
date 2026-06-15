@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es" data-frame="on">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto — Pide tu presupuesto | Reformanu</title>
+<meta name="description" content="Contacta con Reformanu: WhatsApp, teléfono 623 177 383, email info@reformanu.com o formulario. Reformas en Elche, Santa Pola y Alicante. Respuesta en menos de 24h.">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="reformanu-premium.css">
+</head>
+<body>
+
+<header class="site-header on-dark" data-screen-label="Header">
+  <div class="wrap">
+    <a class="logo" href="index.html"><strong>REFORMA<em>NU</em></strong><span>Elche · Santa Pola</span></a>
+    <nav class="nav">
+      <a href="index.html">Inicio</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="proyectos.html">Proyectos</a>
+      <a href="casos.html">Casos</a>
+      <a href="garantia.html">Garantía</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <button class="menu-btn" type="button" aria-label="Abrir menú" onclick="this.closest('.site-header').classList.toggle('menu-open');">☰</button>
+    <a class="btn btn-primary btn-sm" href="#contacto">Pedir presupuesto</a>
+  </div>
+</header>
+
+<section class="page-hero on-dark" data-screen-label="Cabecera Contacto">
+  <div class="wrap">
+    <div class="crumb"><a href="index.html">Inicio</a> <span>/</span> <span>Contacto</span></div>
+    <span class="kicker centered">Hablemos</span>
+    <h1>¿Hablamos de <span class="hl">tu reforma</span>?</h1>
+    <p>Cuéntanos qué tienes en mente. Te respondemos en menos de 24h con una primera valoración, sin compromiso.</p>
+  </div>
+</section>
+
+<!-- ============ CONTACTO ============ -->
+<section class="section contact on-dark" id="contacto" data-screen-label="Contacto" style="padding-top:72px">
+  <div class="wrap">
+    <div class="side">
+      <span class="kicker">Canales directos</span>
+      <h2>Llámanos o escríbenos</h2>
+      <p>Si estamos en obra, te respondemos en cuanto podemos. Para lo más rápido, WhatsApp.</p>
+      <div class="channels">
+        <a class="channel" href="tel:+34623177383"><span class="ic">✆</span> 623 177 383</a>
+        <a class="channel" href="mailto:info@reformanu.com"><span class="ic">✉</span> info@reformanu.com</a>
+        <a class="channel" href="https://wa.me/34623177383?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20una%20reforma." target="_blank" rel="noopener"><span class="ic">✦</span> WhatsApp directo</a>
+        <span class="channel"><span class="ic">⌖</span> Elche · Santa Pola (Alicante)</span>
+        <span class="channel"><span class="ic">◷</span> Lunes a viernes · 9:00–19:00</span>
+      </div>
+    </div>
+    <!--
+      FORMULARIO: funciona en CUALQUIER hosting (Vercel, GitHub Pages, etc.).
+      Para que los mensajes te lleguen, sustituye TU_CODIGO (abajo, en action="...")
+      por el código que te da Formspree (gratis). Está explicado paso a paso en
+      la guía "GUIA-PUBLICAR-LA-WEB.md", PARTE 4.
+      Mientras no lo configures, el botón avisa y siguen funcionando WhatsApp y teléfono.
+    -->
+    <form class="form-card" name="presupuesto" action="https://formspree.io/f/TU_CODIGO" method="POST" onsubmit="event.preventDefault(); var f=this; if(f.getAttribute('action').indexOf('TU_CODIGO')!==-1){ alert('El formulario aún no está configurado. Sigue la PARTE 4 de la guía para activarlo. Mientras tanto, contáctanos por WhatsApp o teléfono.'); return; } var b=f.querySelector('button[type=submit]'); if(b){b.disabled=true; b.textContent='Enviando…';} fetch(f.getAttribute('action'), {method:'POST', body:new FormData(f), headers:{'Accept':'application/json'}}).then(function(){ f.reset(); document.getElementById('form-ok').style.display='flex'; }).catch(function(){ window.location='mailto:info@reformanu.com'; }).finally(function(){ if(b){b.disabled=false; b.textContent='Enviar solicitud';} });">
+      <input type="hidden" name="_subject" value="Nueva solicitud de presupuesto · web Reformanu">
+      <p style="display:none"><label>No rellenar si eres humano: <input name="_gotcha"></label></p>
+      <h3>Pide tu presupuesto gratis</h3>
+      <p class="form-note">Solo 1 minuto. Te responderemos en menos de 24h.</p>
+      <div class="form-grid">
+        <div class="field">
+          <label for="f-nombre">Nombre <span class="req">*</span></label>
+          <input id="f-nombre" type="text" name="nombre" placeholder="Tu nombre" required>
+        </div>
+        <div class="field">
+          <label for="f-telefono">Teléfono <span class="req">*</span></label>
+          <input id="f-telefono" type="tel" name="telefono" placeholder="600 00 00 00" required>
+        </div>
+        <div class="field full">
+          <label for="f-email">Email <span style="text-transform: none; letter-spacing: 0.04em;">(opcional)</span></label>
+          <input id="f-email" type="email" name="email" placeholder="nombre@ejemplo.com">
+        </div>
+        <div class="field full">
+          <label for="f-servicio">Servicio de interés <span class="req">*</span></label>
+          <select id="f-servicio" name="servicio" required>
+            <option value="" selected disabled>Selecciona un servicio</option>
+            <option>Reforma integral</option>
+            <option>Reforma de baño</option>
+            <option>Reforma de cocina</option>
+            <option>Impermeabilización y humedades</option>
+            <option>Suelos</option>
+            <option>Escaleras</option>
+            <option>Vallas y cerramientos</option>
+            <option>Otros servicios</option>
+          </select>
+        </div>
+        <div class="field full">
+          <label for="f-mensaje">Cuéntanos tu proyecto <span style="text-transform: none; letter-spacing: 0.04em;">(opcional)</span></label>
+          <textarea id="f-mensaje" name="mensaje" placeholder="Qué quieres reformar, plazos, dudas…"></textarea>
+        </div>
+        <label class="consent">
+          <input type="checkbox" name="privacidad" required>
+          <span>He leído y acepto la <a href="#">Política de Privacidad</a>.</span>
+        </label>
+        <div class="form-actions">
+          <button class="btn btn-primary btn-lg btn-framed" type="submit">Enviar solicitud</button>
+          <span class="sla">Te respondemos en &lt;24h · Sin compromiso</span>
+          <span id="form-ok" style="display:none; align-items:center; gap:10px; color:var(--navy); font-size:14px; font-weight:600;">✓ ¡Gracias! Te responderemos en menos de 24h.</span>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>
+
+<footer class="site-footer on-dark" data-screen-label="Footer">
+  <div class="wrap">
+    <div class="top">
+      <div class="brand">
+        <a class="logo" href="index.html"><strong>REFORMA<em>NU</em></strong><span>Elche · Santa Pola</span></a>
+        <p>Reformas integrales, baños, cocinas e impermeabilización en Elche y Santa Pola. Equipo propio y garantía por escrito.</p>
+        <div class="f-proof"><span class="stars">★★★★★</span> Opiniones verificadas en Google</div>
+      </div>
+      <div><h4>Servicios</h4><ul><li><a href="servicios.html">Reformas integrales</a></li><li><a href="servicios.html">Reformas de baños</a></li><li><a href="servicios.html">Reformas de cocinas</a></li><li><a href="servicios.html">Impermeabilización</a></li></ul></div>
+      <div><h4>Enlaces</h4><ul><li><a href="proyectos.html">Proyectos</a></li><li><a href="casos.html">Casos</a></li><li><a href="garantia.html">Garantía</a></li><li><a href="nosotros.html">Nosotros</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+      <div><h4>Contacto</h4><ul class="contact-list"><li><span class="ic">✆</span><a href="tel:+34623177383">623 177 383</a></li><li><span class="ic">✉</span><a href="mailto:info@reformanu.com">info@reformanu.com</a></li><li><span class="ic">⌖</span><span>Elche · Santa Pola (Alicante)</span></li><li><span class="ic">◷</span><span>Lunes a viernes · 9:00–19:00</span></li></ul></div>
+    </div>
+    <div class="legal">
+      <span>© 2026 Reformanu · Manuel Ángel Belmonte Díaz · NIF 74246271V</span>
+      <nav><a href="#">Aviso legal</a><a href="#">Política de privacidad</a><a href="#">Política de cookies</a></nav>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/34623177383?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20una%20reforma." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a9.9 9.9 0 0 0-8.5 15.1L2 22l5-1.4A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.6.1a6.7 6.7 0 0 1-2-1.2 7.4 7.4 0 0 1-1.4-1.7c-.1-.3 0-.4.1-.5l.4-.5a1.7 1.7 0 0 0 .3-.4.5.5 0 0 0 0-.4c0-.1-.6-1.4-.8-1.9s-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.1 5 5 0 0 0 1.1 2.7 11.4 11.4 0 0 0 4.4 3.8 14.5 14.5 0 0 0 1.5.6 3.6 3.6 0 0 0 1.6.1 2.7 2.7 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.2-.3-.2-.5-.4Z"></path></svg>
+</a>
+
+<div id="tweaks-root"></div>
+
+<script src="image-slot.js"></script>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+<script type="text/babel" src="reformanu-tweaks.jsx"></script>
+<script src="i18n.js"></script>
+
+</body>
+</html>

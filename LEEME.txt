@@ -1,0 +1,10 @@
+ESTA es la web que se publica (y SOLO esta).
+
+Contiene las 7 páginas (index, servicios, proyectos, casos, garantía,
+nosotros, contacto), sus estilos, sus imágenes y el archivo de fotos
+(.image-slots.state.json). Nada más.
+
+NO mezcles aquí las carpetas "reformanu-next" ni "uploads": no forman
+parte de la web y fueron el origen de que antes se viera "lo de ayer".
+
+Cómo publicarla: abre la guía "GUIA-PUBLICAR-LA-WEB.md" del proyecto.

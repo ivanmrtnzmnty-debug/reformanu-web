@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es" data-frame="on">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Casos reales — Reformas paso a paso | Reformanu</title>
+<meta name="description" content="Reformas reales paso a paso por Reformanu: del estado inicial al acabado final. Varias fotos del proceso de cada obra en Elche, Santa Pola y Alicante.">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="reformanu-premium.css">
+<style>
+  /* ============ CASOS · proceso paso a paso ============ */
+  .cases { display: flex; flex-direction: column; gap: 92px; }
+  .case { scroll-margin-top: 90px; }
+  .case-head { margin-bottom: 26px; }
+  .case-head .kicker { margin-bottom: 10px; }
+  .case-head h2 { font-size: clamp(26px, 3vw, 36px); font-weight: 800; color: var(--ink); letter-spacing: -0.01em; margin: 0; }
+  .case-head p { color: var(--body); font-size: 17px; max-width: 60ch; text-wrap: pretty; margin: 12px 0 0; }
+  .case-meta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+  .case-chip {
+    font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.03em;
+    padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px;
+    color: var(--body); background: #fff;
+  }
+  /* Imagen destacada (resultado) */
+  .case-feature {
+    position: relative; border-radius: 16px; overflow: hidden;
+    box-shadow: var(--shadow-card); margin-bottom: 16px;
+  }
+  .case-feature image-slot { display: block; width: 100%; height: clamp(280px, 42vw, 520px); }
+  .case-feature .wm {
+    position: absolute; right: 16px; top: 14px; z-index: 3;
+    font-family: var(--font-sans); font-weight: 700; font-size: 12px; letter-spacing: 0.16em;
+    color: rgba(255, 255, 255, 0.55); text-shadow: 0 1px 4px rgba(10, 28, 57, 0.55); pointer-events: none;
+  }
+  .case-feature .res-tag {
+    position: absolute; left: 16px; bottom: 14px; z-index: 3;
+    background: var(--gold-mid); color: var(--navy);
+    font-family: var(--font-mono); font-size: 12px; font-weight: 600; letter-spacing: 0.02em;
+    padding: 6px 12px; border-radius: 8px; pointer-events: none;
+  }
+  /* Tira de proceso */
+  .case-process { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+  .case-step .ph { position: relative; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow-card); }
+  .case-step image-slot { display: block; width: 100%; height: 168px; }
+  .case-step .num {
+    position: absolute; left: 10px; top: 10px; z-index: 3;
+    width: 26px; height: 26px; border-radius: 50%;
+    background: var(--navy); color: #fff;
+    font-family: var(--font-mono); font-size: 12px;
+    display: flex; align-items: center; justify-content: center; pointer-events: none;
+  }
+  .case-step .cap { margin-top: 11px; font-size: 13.5px; font-weight: 600; color: var(--ink); }
+  @media (max-width: 900px) { .case-process { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 520px) {
+    .case-process { grid-template-columns: 1fr; }
+    .case-step image-slot { height: 210px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header on-dark" data-screen-label="Header">
+  <div class="wrap">
+    <a class="logo" href="index.html"><strong>REFORMA<em>NU</em></strong><span>Elche · Santa Pola</span></a>
+    <nav class="nav">
+      <a href="index.html">Inicio</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="proyectos.html">Proyectos</a>
+      <a href="casos.html" class="active">Casos</a>
+      <a href="garantia.html">Garantía</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <button class="menu-btn" type="button" aria-label="Abrir menú" onclick="this.closest('.site-header').classList.toggle('menu-open');">☰</button>
+    <a class="btn btn-primary btn-sm" href="contacto.html">Pedir presupuesto</a>
+  </div>
+</header>
+
+<!-- ============ PAGE HERO ============ -->
+<section class="page-hero on-dark" data-screen-label="Cabecera Casos">
+  <div class="wrap">
+    <div class="crumb"><a href="index.html">Inicio</a> <span>/</span> <a href="proyectos.html">Proyectos</a> <span>/</span> <span>Casos</span></div>
+    <span class="kicker">Reformas paso a paso</span>
+    <h1>Del estado inicial <span class="hl">al acabado final</span></h1>
+    <p>Cada reforma, contada con sus propias fotos: el punto de partida, la obra y el resultado. Así se ve el trabajo real de nuestro equipo en Elche, Santa Pola y provincia de Alicante.</p>
+  </div>
+</section>
+
+<!-- ============ CASOS ============ -->
+<section class="section" data-screen-label="Casos reales">
+  <div class="wrap">
+    <div class="cases">
+
+      <!-- ──────────────────────────────────────────────────────────────
+           CÓMO AÑADIR UN PROYECTO NUEVO:
+           1) Copia un bloque <article class="case"> … </article> entero.
+           2) Cambia el título, el texto y las etiquetas (case-chip).
+           3) Pon un id ÚNICO en cada image-slot (ej. caso-NOMBRE-result,
+              caso-NOMBRE-01 … caso-NOMBRE-05). El id es lo que guarda la foto.
+           4) Arrastra tus fotos sobre cada hueco (se guardan solas).
+           Carpeta sugerida para guardar los originales: img/casos/NOMBRE/
+           ────────────────────────────────────────────────────────────── -->
+
+      <!-- CASO 1 · Reforma integral -->
+      <article class="case" id="caso-integral" data-screen-label="Caso · Reforma integral">
+        <div class="case-head">
+          <span class="kicker">Caso 01</span>
+          <h2>Reforma integral de vivienda · Santa Pola</h2>
+          <p>Vivienda reformada de principio a fin por nuestro equipo: distribución, instalaciones de fontanería y electricidad, alicatados, solados y acabados.</p>
+          <div class="case-meta">
+            <span class="case-chip">Reforma integral</span>
+            <span class="case-chip">Cocina + baños</span>
+            <span class="case-chip">Santa Pola</span>
+          </div>
+        </div>
+        <div class="case-feature">
+          <image-slot id="caso-integral-result" fit="cover" shape="rect" placeholder="Foto del resultado final (apaisada, alta calidad)"></image-slot>
+          <span class="wm">REFORMANU</span>
+          <span class="res-tag">Resultado</span>
+        </div>
+        <div class="case-process">
+          <div class="case-step"><div class="ph"><span class="num">1</span><image-slot id="caso-integral-01" fit="cover" shape="rect" placeholder="Antes"></image-slot></div><div class="cap">Punto de partida</div></div>
+          <div class="case-step"><div class="ph"><span class="num">2</span><image-slot id="caso-integral-02" fit="cover" shape="rect" placeholder="Obra"></image-slot></div><div class="cap">Demolición y obra</div></div>
+          <div class="case-step"><div class="ph"><span class="num">3</span><image-slot id="caso-integral-03" fit="cover" shape="rect" placeholder="Instalaciones"></image-slot></div><div class="cap">Instalaciones</div></div>
+          <div class="case-step"><div class="ph"><span class="num">4</span><image-slot id="caso-integral-04" fit="cover" shape="rect" placeholder="Alicatado"></image-slot></div><div class="cap">Alicatado y solado</div></div>
+          <div class="case-step"><div class="ph"><span class="num">5</span><image-slot id="caso-integral-05" fit="cover" shape="rect" placeholder="Acabado"></image-slot></div><div class="cap">Acabado final</div></div>
+        </div>
+      </article>
+
+      <!-- CASO 2 · Baño completo -->
+      <article class="case" id="caso-bano" data-screen-label="Caso · Baño completo">
+        <div class="case-head">
+          <span class="kicker">Caso 02</span>
+          <h2>Reforma completa de baño · Elche</h2>
+          <p>Baño renovado por completo: sustitución de instalaciones, impermeabilización, plato de ducha de obra, alicatado y mobiliario a medida.</p>
+          <div class="case-meta">
+            <span class="case-chip">Reforma de baño</span>
+            <span class="case-chip">Plato de obra</span>
+            <span class="case-chip">Elche</span>
+          </div>
+        </div>
+        <div class="case-feature">
+          <image-slot id="caso-bano-result" fit="cover" shape="rect" placeholder="Foto del resultado final (apaisada, alta calidad)"></image-slot>
+          <span class="wm">REFORMANU</span>
+          <span class="res-tag">Resultado</span>
+        </div>
+        <div class="case-process">
+          <div class="case-step"><div class="ph"><span class="num">1</span><image-slot id="caso-bano-01" fit="cover" shape="rect" placeholder="Antes"></image-slot></div><div class="cap">Punto de partida</div></div>
+          <div class="case-step"><div class="ph"><span class="num">2</span><image-slot id="caso-bano-02" fit="cover" shape="rect" placeholder="Demolición"></image-slot></div><div class="cap">Demolición</div></div>
+          <div class="case-step"><div class="ph"><span class="num">3</span><image-slot id="caso-bano-03" fit="cover" shape="rect" placeholder="Impermeabilización"></image-slot></div><div class="cap">Impermeabilización</div></div>
+          <div class="case-step"><div class="ph"><span class="num">4</span><image-slot id="caso-bano-04" fit="cover" shape="rect" placeholder="Alicatado"></image-slot></div><div class="cap">Alicatado y plato</div></div>
+          <div class="case-step"><div class="ph"><span class="num">5</span><image-slot id="caso-bano-05" fit="cover" shape="rect" placeholder="Acabado"></image-slot></div><div class="cap">Acabado final</div></div>
+        </div>
+      </article>
+
+      <!-- CASO 3 · Cocina abierta -->
+      <article class="case" id="caso-cocina" data-screen-label="Caso · Cocina abierta">
+        <div class="case-head">
+          <span class="kicker">Caso 03</span>
+          <h2>Cocina abierta al salón · Alicante</h2>
+          <p>Apertura de cocina al salón con nueva distribución, mobiliario, encimera y revestimientos, integrando ambos espacios en uno solo.</p>
+          <div class="case-meta">
+            <span class="case-chip">Reforma de cocina</span>
+            <span class="case-chip">Cocina abierta</span>
+            <span class="case-chip">Alicante</span>
+          </div>
+        </div>
+        <div class="case-feature">
+          <image-slot id="caso-cocina-result" fit="cover" shape="rect" placeholder="Foto del resultado final (apaisada, alta calidad)"></image-slot>
+          <span class="wm">REFORMANU</span>
+          <span class="res-tag">Resultado</span>
+        </div>
+        <div class="case-process">
+          <div class="case-step"><div class="ph"><span class="num">1</span><image-slot id="caso-cocina-01" fit="cover" shape="rect" placeholder="Antes"></image-slot></div><div class="cap">Punto de partida</div></div>
+          <div class="case-step"><div class="ph"><span class="num">2</span><image-slot id="caso-cocina-02" fit="cover" shape="rect" placeholder="Estructura"></image-slot></div><div class="cap">Apertura y estructura</div></div>
+          <div class="case-step"><div class="ph"><span class="num">3</span><image-slot id="caso-cocina-03" fit="cover" shape="rect" placeholder="Mobiliario"></image-slot></div><div class="cap">Mobiliario</div></div>
+          <div class="case-step"><div class="ph"><span class="num">4</span><image-slot id="caso-cocina-04" fit="cover" shape="rect" placeholder="Encimera"></image-slot></div><div class="cap">Encimera y revestimientos</div></div>
+          <div class="case-step"><div class="ph"><span class="num">5</span><image-slot id="caso-cocina-05" fit="cover" shape="rect" placeholder="Acabado"></image-slot></div><div class="cap">Acabado final</div></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ BANNER CTA ============ -->
+<section class="section" data-screen-label="Banner CTA">
+  <div class="wrap">
+    <div class="cta-banner on-dark">
+      <div class="copy">
+        <span class="kicker">Tu próxima reforma</span>
+        <h2>¿Empezamos <span class="hl">tu proyecto</span>?</h2>
+        <p>Cuéntanos qué tienes en mente y te respondemos con una valoración orientativa en menos de 24h, sin compromiso.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary btn-lg btn-framed" href="contacto.html">Pedir presupuesto gratis</a>
+          <a class="btn btn-secondary btn-lg btn-wa" href="https://wa.me/34623177383?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20una%20reforma." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a9.9 9.9 0 0 0-8.5 15.1L2 22l5-1.4A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.6.1a6.7 6.7 0 0 1-2-1.2 7.4 7.4 0 0 1-1.4-1.7c-.1-.3 0-.4.1-.5l.4-.5a1.7 1.7 0 0 0 .3-.4.5.5 0 0 0 0-.4c0-.1-.6-1.4-.8-1.9s-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.1 5 5 0 0 0 1.1 2.7 11.4 11.4 0 0 0 4.4 3.8 14.5 14.5 0 0 0 1.5.6 3.6 3.6 0 0 0 1.6.1 2.7 2.7 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.2-.3-.2-.5-.4Z"></path></svg>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+      <div class="media">
+        <image-slot id="casos-cta" fit="cover" shape="rect" placeholder="Sube aquí una foto de obra (apaisada, alta calidad)"></image-slot>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer on-dark" data-screen-label="Footer">
+  <div class="wrap">
+    <div class="top">
+      <div class="brand">
+        <a class="logo" href="index.html"><strong>REFORMA<em>NU</em></strong><span>Elche · Santa Pola</span></a>
+        <p>Reformas integrales, baños, cocinas e impermeabilización en Elche y Santa Pola. Equipo propio y garantía por escrito.</p>
+        <div class="f-proof"><span class="stars">★★★★★</span> Opiniones verificadas en Google</div>
+      </div>
+      <div><h4>Servicios</h4><ul><li><a href="servicios.html">Reformas integrales</a></li><li><a href="servicios.html">Reformas de baños</a></li><li><a href="servicios.html">Reformas de cocinas</a></li><li><a href="servicios.html">Impermeabilización</a></li></ul></div>
+      <div><h4>Enlaces</h4><ul><li><a href="proyectos.html">Proyectos</a></li><li><a href="casos.html">Casos</a></li><li><a href="garantia.html">Garantía</a></li><li><a href="nosotros.html">Nosotros</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+      <div><h4>Contacto</h4><ul class="contact-list"><li><span class="ic">✆</span><a href="tel:+34623177383">623 177 383</a></li><li><span class="ic">✉</span><a href="mailto:info@reformanu.com">info@reformanu.com</a></li><li><span class="ic">⌖</span><span>Elche · Santa Pola (Alicante)</span></li><li><span class="ic">◷</span><span>Lunes a viernes · 9:00–19:00</span></li></ul></div>
+    </div>
+    <div class="legal">
+      <span>© 2026 Reformanu · Manuel Ángel Belmonte Díaz · NIF 74246271V</span>
+      <nav><a href="#">Aviso legal</a><a href="#">Política de privacidad</a><a href="#">Política de cookies</a></nav>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/34623177383?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20una%20reforma." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a9.9 9.9 0 0 0-8.5 15.1L2 22l5-1.4A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.6.1a6.7 6.7 0 0 1-2-1.2 7.4 7.4 0 0 1-1.4-1.7c-.1-.3 0-.4.1-.5l.4-.5a1.7 1.7 0 0 0 .3-.4.5.5 0 0 0 0-.4c0-.1-.6-1.4-.8-1.9s-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.1 5 5 0 0 0 1.1 2.7 11.4 11.4 0 0 0 4.4 3.8 14.5 14.5 0 0 0 1.5.6 3.6 3.6 0 0 0 1.6.1 2.7 2.7 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.2-.3-.2-.5-.4Z"></path></svg>
+</a>
+
+<div id="tweaks-root"></div>
+
+<script src="image-slot.js"></script>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+<script type="text/babel" src="reformanu-tweaks.jsx"></script>
+<script src="i18n.js"></script>
+
+</body>
+</html>
